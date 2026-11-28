@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!--
+  This is your portfolio's home page.
+  HTML describes WHAT is on the page (headings, text, links).
+  The look (colors, spacing, fonts) lives in style.css.
+
+  Look for "EDIT ME" comments: those are the spots to personalize.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit phone screens properly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- EDIT ME: the text shown in the browser tab and in search results -->
+  <title>Sasha Gunn · Portfolio</title>
+  <meta name="description" content="Projects and experiments by Sasha Gunn.">
+  <!-- Connects this page to its stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Top navigation bar ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#top">SG</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Intro ("hero") section: the first thing visitors see ===== -->
+    <section class="hero container">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Sasha Gunn</h1>
+      <!-- EDIT ME: one sentence about what you do or want to do -->
+      <p class="tagline">
+        I build things for the web: useful tools, small games, and
+        experiments with AI. This is where I share them.
+      </p>
+      <div class="hero-buttons">
+        <a class="button primary" href="#projects">See my projects</a>
+        <a class="button" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ===== About section ===== -->
+    <section id="about" class="section container">
+      <h2>About me</h2>
+      <!-- EDIT ME: a few sentences in your own words.
+           Ideas: what got you interested, what you enjoy building,
+           what you're learning next. -->
+      <p>
+        I'm learning to build for the web by making real projects, one at a time.
+        I like turning everyday problems into simple tools that anyone can use
+        right in their browser.
+      </p>
+
+      <h3>What I'm working with</h3>
+      <!-- EDIT ME: add or remove skills as you learn them -->
+      <ul class="tags">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>AI tools</li>
+      </ul>
+    </section>
+
+    <!-- ===== Projects section =====
+         Each project is a "card". To add a new project, copy one whole
+         <article class="card"> ... </article> block and change its text. -->
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="cards">
+
+        <article class="card">
+          <span class="status live">Live</span>
+          <h3>This portfolio</h3>
+          <p>
+            My personal site, built from scratch with HTML and CSS and
+            hosted for free on GitHub Pages.
+          </p>
+          <!-- EDIT ME: replace your-username with your GitHub username -->
+          <a class="card-link" href="https://github.com/your-username">View the code →</a>
+        </article>
+
+        <article class="card">
+          <span class="status soon">Coming soon</span>
+          <h3>Habit tracker</h3>
+          <p>
+            Daily check-ins, streaks, and progress charts. Everything is
+            saved in your own browser.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="status soon">Coming soon</span>
+          <h3>AI companion chat</h3>
+          <p>
+            A personal chat companion with its own personality and memory,
+            powered by Claude.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Contact section ===== -->
+    <section id="contact" class="section container">
+      <h2>Get in touch</h2>
+      <p>The best way to see what I'm up to is on GitHub.</p>
+      <!-- EDIT ME: replace your-username with your GitHub username.
+           You can add more links here later (LinkedIn, email, etc.). -->
+      <ul class="contact-links">
+        <li><a class="button" href="https://github.com/your-username">GitHub</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- The year is filled in automatically by the small script below -->
+      <p>© <span id="year"></span> Sasha Gunn</p>
+    </div>
+  </footer>
+
+  <!-- A tiny bit of JavaScript: puts the current year in the footer,
+       so you never have to update it by hand. -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
