@@ -246,6 +246,23 @@ h3 {
   text-decoration: none;
 }
 
+/* A highlighted card for your favorite project.
+   To feature a different project, move class="card featured" onto it. */
+.card.featured {
+  border-color: var(--accent);
+  border-width: 2px;
+}
+
+/* Smaller tags used inside cards */
+.tags.small {
+  margin: 0 0 16px;
+}
+
+.tags.small li {
+  font-size: 0.75rem;
+  padding: 2px 10px;
+}
+
 /* Little label at the top of each card */
 .status {
   align-self: flex-start;

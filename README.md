@@ -13,6 +13,7 @@ Built with plain **HTML** and **CSS**, no frameworks, and hosted on **GitHub Pag
 
 ## Projects
 
+- **[Raccoonia-on-the-Lake](https://claude.ai/artifact/AiycaqbjuxbMS9n7tNkHpj)**: a pixel-art adventure game set in a raccoon version of Toronto
 - **This portfolio**: live
 - **Habit tracker**: coming soon
 - **AI companion chat**: coming soon
