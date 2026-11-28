@@ -18,7 +18,7 @@ It uses your computer's built-in fonts, so nothing is downloaded from a font ser
 
 ## Projects
 
-- **[Raccoonia-on-the-Lake](https://claude.ai/artifact/AiycaqbjuxbMS9n7tNkHpj)**: a pixel-art adventure game set in a raccoon version of Toronto (a work of fiction and parody, not affiliated with any company or team)
+- **[Raccoonia-on-the-Lake](https://mizsashagunn.github.io/raccoonia-on-the-lake/)** ([code](https://github.com/MizSashaGunn/raccoonia-on-the-lake)): a pixel-art adventure game set in a raccoon version of Toronto (a work of fiction and parody, not affiliated with any company or team)
 - **This portfolio**: live
-- **[Glim](https://mizsashagunn.github.io/glim/)**: a gentle habit companion that glows when you look after yourself
+- **[Glim](https://mizsashagunn.github.io/glim/)** ([code](https://github.com/MizSashaGunn/glim), [Android app](https://github.com/MizSashaGunn/glim-android/releases/latest)): a gentle habit companion that glows when you look after yourself
 - **AI companion chat**: coming soon

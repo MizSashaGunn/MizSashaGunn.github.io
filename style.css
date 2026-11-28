@@ -253,6 +253,21 @@ h3 {
   text-decoration: none;
 }
 
+/* A card's main link, with smaller extra links underneath */
+.card-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.card-link.small {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.card-link.small:hover {
+  color: var(--accent);
+}
+
 /* A highlighted card for your favorite project.
    To feature a different project, move class="card featured" onto it. */
 .card.featured {
