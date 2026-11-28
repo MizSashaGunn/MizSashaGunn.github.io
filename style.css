@@ -9,14 +9,14 @@
 /* ===== Colors and sizes, all in one place =====
    These are "variables": define them once, use them everywhere. */
 :root {
-  --bg: #fbfaf7;          /* page background */
+  --bg: #ffffff;          /* page background */
   --surface: #ffffff;     /* cards */
-  --text: #1d1d1f;        /* main text */
-  --muted: #5f6368;       /* softer text */
-  --border: #e6e2da;      /* thin lines */
-  --accent: #3b5bdb;      /* EDIT ME: your highlight color */
-  --accent-soft: #e8ecfd; /* light version of the accent */
-  --radius: 14px;         /* how rounded the corners are */
+  --text: #1f2933;        /* main text */
+  --muted: #52606d;       /* softer text */
+  --border: #e4e7eb;      /* thin lines */
+  --accent: #0b6e72;      /* teal: the same accent as the quality tools */
+  --accent-soft: #e2f3f2; /* light version of the accent */
+  --radius: 10px;         /* how rounded the corners are */
   --max-width: 960px;     /* how wide the content gets */
 }
 
@@ -24,13 +24,13 @@
    computer or phone is set to dark mode. */
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #121316;
-    --surface: #1b1d22;
-    --text: #ececef;
-    --muted: #a3a7b0;
-    --border: #2c2f36;
-    --accent: #8ea2ff;
-    --accent-soft: #232a45;
+    --bg: #10181d;
+    --surface: #16222a;
+    --text: #e6edf1;
+    --muted: #aab7c2;
+    --border: #26343d;
+    --accent: #4fc4bd;
+    --accent-soft: #123232;
   }
 }
 
