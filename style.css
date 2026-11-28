@@ -419,3 +419,18 @@ h3 {
   color: var(--text);
   font-weight: 600;
 }
+
+/* Preview image at the top of each card: same size and shape on every card */
+.card-img {
+  display: block;
+  width: calc(100% + 48px);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  margin: -24px -24px 18px;
+  border-radius: var(--radius) var(--radius) 0 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--border);
+}
