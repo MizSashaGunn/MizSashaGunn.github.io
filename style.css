@@ -130,6 +130,26 @@ h1 {
   margin: 0 0 32px;
 }
 
+/* The "Why philosophy?" note under the intro */
+.why-philosophy {
+  max-width: 38em;
+  margin: -12px 0 32px;
+  padding: 2px 0 2px 16px;
+  border-left: 3px solid var(--accent);
+}
+
+.why-philosophy h2 {
+  font-size: 1.05rem;
+  margin: 0 0 6px;
+  letter-spacing: 0;
+}
+
+.why-philosophy p {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.65;
+}
+
 .hero-buttons {
   display: flex;
   flex-wrap: wrap;
