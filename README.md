@@ -20,5 +20,5 @@ It uses your computer's built-in fonts, so nothing is downloaded from a font ser
 
 - **[Raccoonia-on-the-Lake](https://claude.ai/artifact/AiycaqbjuxbMS9n7tNkHpj)**: a pixel-art adventure game set in a raccoon version of Toronto (a work of fiction and parody, not affiliated with any company or team)
 - **This portfolio**: live
-- **Glim**: a gentle habit companion that glows when you look after yourself (coming soon)
+- **[Glim](https://mizsashagunn.github.io/glim/)**: a gentle habit companion that glows when you look after yourself
 - **AI companion chat**: coming soon
