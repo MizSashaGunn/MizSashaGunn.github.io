@@ -5,6 +5,8 @@ My personal portfolio site, where I share the projects I build.
 Built with plain **HTML** and **CSS**, no frameworks, and hosted on **GitHub Pages**.
 It uses your computer's built-in fonts, so nothing is downloaded from a font service.
 
+**Privacy:** no cookies, no analytics, no tracking, and no outside services. Raccoonia-on-the-Lake also loads everything from its own page, including its 3D engine ([three.js](https://threejs.org), MIT license).
+
 **Built with Claude.** I make these projects with Claude, Anthropic's AI. I come up with the ideas, characters and direction, work with Claude to write the code, and then test and refine everything myself.
 
 ## What's inside
