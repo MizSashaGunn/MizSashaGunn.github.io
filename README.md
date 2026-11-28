@@ -20,6 +20,10 @@ It uses your computer's built-in fonts, so nothing is downloaded from a font ser
 
 The home page groups four tools, in the order you would use them: the Control Chart Playground, the Fishbone Maker, the 5 Whys Coach, and the Quality Improvement Board. Six Sigma is a registered trademark of Motorola, Inc. ADKAR is a registered trademark of Prosci, Inc. These are independent learning projects, not affiliated with either company.
 
+## Applied Philosophy
+
+Rules, definitions and reasoning for QA: the [QA Ontology](https://mizsashagunn.github.io/qa-ontology/) (definitions), [Rule Clarity Checker](https://mizsashagunn.github.io/rule-clarity-checker/) (language), [Fairness Lens](https://mizsashagunn.github.io/fairness-lens/) (ethics) and [Argument Mapper](https://mizsashagunn.github.io/argument-mapper/) (logic). Protégé is a project of Stanford University; not affiliated.
+
 ## Projects
 
 - **[Raccoonia-on-the-Lake](https://mizsashagunn.github.io/raccoonia-on-the-lake/)** ([code](https://github.com/MizSashaGunn/raccoonia-on-the-lake)): a pixel-art adventure game set in a raccoon version of Toronto (a work of fiction and parody, not affiliated with any company or team)
