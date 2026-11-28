@@ -16,6 +16,10 @@ It uses your computer's built-in fonts, so nothing is downloaded from a font ser
 | `index.html` | The page content: intro, about, projects, contact |
 | `style.css` | The look: colors, layout, spacing, dark mode |
 
+## Quality Toolkit
+
+The home page groups four tools, in the order you would use them: the Control Chart Playground, the Fishbone Maker, the 5 Whys Coach, and the Quality Improvement Board. Six Sigma is a registered trademark of Motorola, Inc. ADKAR is a registered trademark of Prosci, Inc. These are independent learning projects, not affiliated with either company.
+
 ## Projects
 
 - **[Raccoonia-on-the-Lake](https://mizsashagunn.github.io/raccoonia-on-the-lake/)** ([code](https://github.com/MizSashaGunn/raccoonia-on-the-lake)): a pixel-art adventure game set in a raccoon version of Toronto (a work of fiction and parody, not affiliated with any company or team)
@@ -24,4 +28,5 @@ It uses your computer's built-in fonts, so nothing is downloaded from a font ser
 - **[Quality Improvement Board](https://mizsashagunn.github.io/quality-improvement-board/)** ([code](https://github.com/MizSashaGunn/quality-improvement-board)): a DMAIC/DMADV Six Sigma dashboard with dummy data (ADKAR is a registered trademark of Prosci, Inc.; Six Sigma is a registered trademark of Motorola, Inc.; not affiliated with either)
 - **[Control Chart Playground](https://mizsashagunn.github.io/control-chart-playground/)** ([code](https://github.com/MizSashaGunn/control-chart-playground)): paste numbers, get a control chart that explains itself in plain English
 - **[Fishbone Maker](https://mizsashagunn.github.io/fishbone-maker/)** ([code](https://github.com/MizSashaGunn/fishbone-maker)): build a cause and effect diagram and highlight the causes to test first
+- **[5 Whys Coach](https://mizsashagunn.github.io/five-whys-coach/)** ([code](https://github.com/MizSashaGunn/five-whys-coach)): a guided 5 Whys with coaching tips, from problem to root cause
 - **AI companion chat**: coming soon
