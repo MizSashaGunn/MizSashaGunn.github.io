@@ -188,6 +188,13 @@ h3 {
   max-width: 40em;
 }
 
+/* The "How I build" note in the About section */
+.built-with {
+  background: var(--accent-soft);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+}
+
 /* Skill "tags" */
 .tags {
   display: flex;

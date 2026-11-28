@@ -3,6 +3,9 @@
 My personal portfolio site, where I share the projects I build.
 
 Built with plain **HTML** and **CSS**, no frameworks, and hosted on **GitHub Pages**.
+It uses your computer's built-in fonts, so nothing is downloaded from a font service.
+
+**Built with Claude.** I make these projects with Claude, Anthropic's AI. I come up with the ideas, characters and direction, work with Claude to write the code, and then test and refine everything myself.
 
 ## What's inside
 
@@ -13,7 +16,7 @@ Built with plain **HTML** and **CSS**, no frameworks, and hosted on **GitHub Pag
 
 ## Projects
 
-- **[Raccoonia-on-the-Lake](https://claude.ai/artifact/AiycaqbjuxbMS9n7tNkHpj)**: a pixel-art adventure game set in a raccoon version of Toronto
+- **[Raccoonia-on-the-Lake](https://claude.ai/artifact/AiycaqbjuxbMS9n7tNkHpj)**: a pixel-art adventure game set in a raccoon version of Toronto (a work of fiction and parody, not affiliated with any company or team)
 - **This portfolio**: live
 - **Habit tracker**: coming soon
 - **AI companion chat**: coming soon
