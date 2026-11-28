@@ -22,4 +22,5 @@ It uses your computer's built-in fonts, so nothing is downloaded from a font ser
 - **This portfolio**: live
 - **[Glim](https://mizsashagunn.github.io/glim/)** ([code](https://github.com/MizSashaGunn/glim), [Android app](https://github.com/MizSashaGunn/glim-android/releases/latest)): a gentle habit companion that glows when you look after yourself
 - **[Quality Improvement Board](https://mizsashagunn.github.io/quality-improvement-board/)** ([code](https://github.com/MizSashaGunn/quality-improvement-board)): a DMAIC/DMADV Six Sigma dashboard with dummy data (ADKAR is a registered trademark of Prosci, Inc.; Six Sigma is a registered trademark of Motorola, Inc.; not affiliated with either)
+- **[Control Chart Playground](https://mizsashagunn.github.io/control-chart-playground/)** ([code](https://github.com/MizSashaGunn/control-chart-playground)): paste numbers, get a control chart that explains itself in plain English
 - **AI companion chat**: coming soon
