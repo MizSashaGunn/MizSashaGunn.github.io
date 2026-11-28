@@ -35,4 +35,5 @@ Rules, definitions and reasoning for QA: the [QA Ontology](https://mizsashagunn.
 - **[5 Whys Coach](https://mizsashagunn.github.io/five-whys-coach/)** ([code](https://github.com/MizSashaGunn/five-whys-coach)): a guided 5 Whys with coaching tips, from problem to root cause
 - **[QA SQL Lab](https://mizsashagunn.github.io/qa-sql-lab/)** ([code](https://github.com/MizSashaGunn/qa-sql-lab)): 11 SQL lessons built on call-centre QA questions, using made-up data in the browser (engine: SQLite via sql.js, MIT)
 - **[QA Excel Practice](https://mizsashagunn.github.io/qa-excel-practice/)** ([code](https://github.com/MizSashaGunn/qa-excel-practice)): a self-checking Excel workbook on the same made-up QA data, plus a Power BI guide (Excel and Power BI are trademarks of Microsoft; not affiliated)
+- **[QA Python Lab](https://mizsashagunn.github.io/qa-python-lab/)** ([code](https://github.com/MizSashaGunn/qa-python-lab)): 10 Python lessons on the same made-up QA data, with real Python in the browser (Pyodide, MPL-2.0; Python is a trademark of the Python Software Foundation; not affiliated)
 - **AI companion chat**: coming soon
