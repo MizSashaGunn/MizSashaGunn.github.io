@@ -21,4 +21,5 @@ It uses your computer's built-in fonts, so nothing is downloaded from a font ser
 - **[Raccoonia-on-the-Lake](https://mizsashagunn.github.io/raccoonia-on-the-lake/)** ([code](https://github.com/MizSashaGunn/raccoonia-on-the-lake)): a pixel-art adventure game set in a raccoon version of Toronto (a work of fiction and parody, not affiliated with any company or team)
 - **This portfolio**: live
 - **[Glim](https://mizsashagunn.github.io/glim/)** ([code](https://github.com/MizSashaGunn/glim), [Android app](https://github.com/MizSashaGunn/glim-android/releases/latest)): a gentle habit companion that glows when you look after yourself
+- **[Quality Improvement Board](https://mizsashagunn.github.io/quality-improvement-board/)** ([code](https://github.com/MizSashaGunn/quality-improvement-board)): a DMAIC/DMADV Six Sigma dashboard with dummy data (ADKAR is a registered trademark of Prosci, Inc.; Six Sigma is a registered trademark of Motorola, Inc.; not affiliated with either)
 - **AI companion chat**: coming soon
