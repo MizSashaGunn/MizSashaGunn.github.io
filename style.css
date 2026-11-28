@@ -324,8 +324,22 @@ h3 {
 
 /* ===== Small screens (phones) ===== */
 @media (max-width: 560px) {
+  /* With five menu links, let them wrap onto a second line instead of running off the screen */
+  .nav {
+    height: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    align-items: flex-start;
+    gap: 14px;
+  }
   .nav-links {
-    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px 14px;
+    font-size: 0.95rem;
+  }
+  .nav-links a {
+    white-space: nowrap;
   }
   .hero {
     padding-top: 56px;
