@@ -29,4 +29,5 @@ The home page groups four tools, in the order you would use them: the Control Ch
 - **[Control Chart Playground](https://mizsashagunn.github.io/control-chart-playground/)** ([code](https://github.com/MizSashaGunn/control-chart-playground)): paste numbers, get a control chart that explains itself in plain English
 - **[Fishbone Maker](https://mizsashagunn.github.io/fishbone-maker/)** ([code](https://github.com/MizSashaGunn/fishbone-maker)): build a cause and effect diagram and highlight the causes to test first
 - **[5 Whys Coach](https://mizsashagunn.github.io/five-whys-coach/)** ([code](https://github.com/MizSashaGunn/five-whys-coach)): a guided 5 Whys with coaching tips, from problem to root cause
+- **[QA SQL Lab](https://mizsashagunn.github.io/qa-sql-lab/)** ([code](https://github.com/MizSashaGunn/qa-sql-lab)): 11 SQL lessons built on call-centre QA questions, using made-up data in the browser (engine: SQLite via sql.js, MIT)
 - **AI companion chat**: coming soon
